@@ -1,6 +1,5 @@
 ---
-title: Welcome to my blog!
+title: Home
 ---
 # This is a heading #
----
 text
