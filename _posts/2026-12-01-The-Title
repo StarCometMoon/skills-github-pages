@@ -1,0 +1,16 @@
+---
+title: "Post 0"
+date: 2026-12-01
+---
+# This is the heading
+Then there is text and a 
+## subheading
+Then more text
+and more
+---
+{
+  "firstName": "John",
+  "lastName": "Smith",
+  "age": 25
+}
+---
